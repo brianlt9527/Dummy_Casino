@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+lib/
+
+# Foundry / Solidity
+cache/
+out/
+broadcast/
+foundry.lock
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+ios/
+android/
+
+# Environment files (CRITICAL: DO NOT UPLOAD)
+.env
+.env*.local
+
+# macOS
+.DS_Store
+
+# Debug/Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
